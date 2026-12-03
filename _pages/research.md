@@ -10,7 +10,7 @@ author_profile: true
 
 Income-Based Electric Vehicle Incentives and Charging Station Entry (with Matt Woerman)
 
-Bhishma R. Dahal, Seth J. K. Mason, Daniel F. Mooney, Dana L. Hoag, and Jesse Burkhardt. 2025. “Producer willingness to participate in agricultural water conservation programs: Evidence from the Upper Colorado River Basin.” _Revisions requested_, *Applied Economic Perspectives and Policy*.
+Producer willingness to participate in agricultural water conservation programs: Evidence from the Upper Colorado River Basin. (with Seth J. K. Mason, Daniel F. Mooney, Dana L. Hoag, and Jesse Burkhardt) _Revise and resubmit_, *Applied Economic Perspectives and Policy*.
 
 ## Work in Progress
 
