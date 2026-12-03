@@ -14,6 +14,8 @@ Bhishma R. Dahal, Seth J. K. Mason, Daniel F. Mooney, Dana L. Hoag, and Jesse Bu
 
 ## Work in Progress
 
+Corridors First: Federal Charging Subsidies and Charging Station Entry (with Matt Woerman)
+
 Indirect Network Effects and Subsidy Design: Evidence from the U.S. Electric Vehicle Market (with Matt Woerman)
 
 Wildfire Smoke, Solar Electricity Generation, and Wholesale Electricity Markets: Evidence from Texas (With Jessee Burkhardt and Matt Woerman)
