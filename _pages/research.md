@@ -8,8 +8,7 @@ author_profile: true
 
 ## Working Papers
 
-Income-Based Electric Vehicle Incentives and Charging Station Entry (with Matt Woerman)
-
+Income-Based Electric Vehicle Incentives and Charging Station Entry (with [Matt Woerman](https://sites.google.com/site/mattwoerman/))
 <details style="margin-bottom: 25px;">
   <summary style="cursor: pointer;">Abstract</summary>
   <p>Electric vehicles (EVs) and charging stations are complements, which creates a coordination failure in their adoption, and this coordination failure is acute in low-income and disadvantaged communities. We leverage the staggered rollout of California’s Enhanced Fleet Modernization Program (EFMP) and Clean Cars for All (CC4A) across Air Quality Management Districts, which provide targeted incentives to low-income and disadvantaged communities, to estimate the effects of targeted EV subsidies on charging-station entry. Using a triple-difference design, we find that eligibility for the income-based targeted subsidies increases the number of new-station entries in eligible zip codes by 0.70 stations per year (170.7% of the mean), the total number of charging ports by 1.6 charging ports per year (115.6% of the mean), and the probability of any station entry by 5 percentage points per year (39.6% of the mean). We find that the number of station entries is concentrated in communities that are both disadvantaged and low-income, and driven largely by the ChargePoint charging network and Pacific Gas and Electric Company (PG&E) electricity service utility. The Level 2 ports largely determine the effects on the total ports. These results suggest that targeted demand-side incentives can generate indirect supply-side responses through network complementarities between vehicle adoption and charging infrastructure.</p>
