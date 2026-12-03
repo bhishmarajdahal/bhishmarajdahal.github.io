@@ -6,6 +6,7 @@ author_profile: true
 
 ## **Colorado State University, Fort Collins**
 
+* Instructor of record , AREC 305: Enterprise Analysis — Spring 2027
 * Instructor, AREC 305: Enterprise Analysis (Online) — Summer 2026, Fall 2026
 * Teaching Assistant, AREC 305: Enterprise Analysis — Spring 2026, Fall 2026
 * Teaching Assistant, AREC 542: Water Resource Economics (Graduate) — Spring 2025
