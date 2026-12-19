@@ -10,9 +10,9 @@ I received my M.S. from the University of Tennessee, Knoxville, in 2023. You can
 
 **Research Interests**
 
-Primary Fields: Applied Microeconomics, Energy and Environmental Economics, Agricultural Economics
+Primary Fields: Applied Microeconomics, Energy and Environmental Economics
 
-Secondary Field: Industrial Organization
+Secondary Field: Industrial Organization, Agricultural Economics
 
 <script>
   document.body.classList.add('home-page');
